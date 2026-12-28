@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Specificityt</title>
+    <style>
+        /* Specificity = 0 */
+        *{
+            color: red;
+        }
+
+        /* Specificity = 10 */
+        .red {
+            color: red;
+        }
+
+        .yellow {
+            color: yellow;
+        }
+
+        .blue {
+            color: blue;
+        }
+
+        [dta-x=a] {
+            background-color: rgb(12, 226, 198);
+        }
+
+        /* Specificity = 1 */
+        h1 {
+            color: red;
+        }
+        /* High specifity with important */
+        h1 {
+            color: green !important;
+        }
+
+        /* Specificity = 100 */
+        #spec {
+            background-color: black;
+        }
+        /* Specificity = 1+10 */
+        h1.blue{
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Specificity = 1000  -->
+    <h1 class="red yellow blue" dta-x="a" id="spec">Hello coders welcome to css stylying</h1>
+</body>
+
+</html>

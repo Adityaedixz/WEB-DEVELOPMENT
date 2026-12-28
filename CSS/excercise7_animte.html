@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main {
+            width: 80vw;
+            height: 90vh;
+            background-color: yellow;
+            position: relative;
+
+
+        }
+
+        .box {
+            height: 70px;
+            width: 70px;
+            background-color: red;
+            border-radius: 50%;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+            animation:
+                adiX 10s linear  infinite ,
+                adiY 1s ease-out  infinite alternate;
+
+        }
+
+        @keyframes adiX {
+            from {
+                left: 0%;
+            }
+
+            to {
+                left: 100%;
+            }
+        }
+
+        @keyframes adiY {
+            from {
+                bottom: 0%;
+            }
+            to{
+               bottom: 50%;
+            }
+        }
+        
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="box"></div>
+    </div>
+</body>
+
+</html>

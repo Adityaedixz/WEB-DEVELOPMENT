@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <style>
+        .container {
+            border: 2px solid orangered;
+            height: 70vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* align-content: flex-start; */
+            /* flex-direction: column; */
+            flex-wrap: wrap;
+            /* flex-flow: row wrap; */
+            /* gap: 5px; */
+            /* row-gap: 5px; */
+            /* column-gap: 10px; */
+            gap: 40px 10px;
+
+        }
+
+        .item {
+            /* flex-grow: 1; */
+            height: 30px;
+            width: 30px;
+            background-color: rgb(246, 10, 10);
+            border: 2px solid black;
+            /* margin: 4px; */
+            color: white;
+
+        }
+
+        .order1 {
+            /*IT IS USE TO REPLACE ITEMS*/
+            order: 1;
+        }
+
+        .order2 {
+            order: -1;
+            /*IT IS USE IN 2x BIG IN OTHER ITEM*/
+            /* flex-grow: 2; */
+            
+            /*USE IN SHRINK ITEM REMOVE WRAP THEN WORK */
+            flex-shrink: 4; 
+            /*IT IS USE IN WITHOUT ALIGN CONTENT*/
+            align-self: flex-end;
+        }
+        
+       
+    </style>
+</head>
+
+<body>
+    <main>
+        <div class="container">
+            <div class="item">1</div>
+            <div class="item order2">2</div>
+            <div class="item">3</div>
+            <div class="item">4</div>
+            <div class="item">5</div>
+            <div class="item">6</div>
+            <div class="item">7</div>
+            <div class="item order1">8</div>
+            <div class="item">9</div>
+            <div class="item">9</div>
+            <div class="item">9</div>
+            <div class="item">9</div>
+            <div class="item">9</div>
+            <div class="item">9</div>
+            <!-- <div class="item">9</div>
+            <div class="item">9</div>
+            <div class="item">9</div>
+            <div class="item">9</div>
+            <div class="item">9</div>
+            <div class="item">9</div>
+            <div class="item">9</div>
+            <div class="item">9</div>
+            <div class="item">9</div>
+            <div class="item">9</div>
+            <div class="item">9</div>
+            <div class="item">9</div>
+            <div class="item">10</div> -->
+
+
+        </div>
+    </main>
+</body>
+
+</html>
+

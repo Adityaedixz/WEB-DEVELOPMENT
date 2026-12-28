@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0%;
+            padding: 0%;
+        }
+
+        html {
+            font-size: 20px;
+        }
+
+        .main {
+            background-color: aqua;
+            border: 2px solid black;
+            /* width: 2048px; */
+            width: 80vw;
+            margin: auto;
+            box-sizing: border-box;
+        }
+
+        .container {
+            background-color: rgb(119, 142, 142);
+            border: 2px solid black;
+            width: 80vw;
+            height: 78vh;
+            padding: 10px;
+            margin: 10px auto;
+            /* min-height: 100vh; */  /* automatic add height with paragrapgh */
+            /* font-size: 18px; */
+            box-sizing: border-box;
+        }
+
+        .container>p {
+            /* font-size: 2em; */ /* inherit to container font size */
+            font-size: 2rem;
+        }
+
+        .mid {
+            background-color: red;
+            color: yellow;
+            font-size: 20px;
+            width: 100vmin;
+            margin: 10px auto;
+            box-sizing: border-box;
+        }
+        .last{
+            background-color: black;
+            color: white;
+            border: 3px solid red;
+        }
+        .last > div{
+            width: 50%;
+            border: 2px solid rgb(121, 127, 238);
+        }
+          .last > div > div{
+            width: 50%;
+            border: 2px solid rgb(212, 99, 241);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        This is a box
+    </div>
+
+    <div class="container">
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit voluptatum facilis minus consequuntur odit vero
+            tempora optio molestiae ab? Quisquam!
+        </p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Totam molestiae suscipit eum nihil ratione. Ea debitis
+        qui sunt corporis illum laudantium ipsum a, distinctio nemo doloribus inventore beatae ab dolorum facilis vitae
+        earum recusandae magni dolor soluta, ex porro aut. Consequatur autem pariatur vel suscipit accusantium, atque
+        incidunt assumenda consectetur.
+    </div>
+    <div class="mid">
+        I am another container
+    </div>
+    <div class="last">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur non eum quibusdam minima voluptas aut
+        recusandae? Esse ratione deleniti quo.
+        <div>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur non eum quibusdam minima voluptas aut
+        recusandae? Esse ratione deleniti quo.
+          <div>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur non eum quibusdam minima voluptas aut
+        recusandae? Esse ratione deleniti quo.
+        </div>
+        </div>
+      
+    </div>
+</body>
+
+</html>

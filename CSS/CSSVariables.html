@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>variables</title>
+    <style>
+        :root {
+            --color: rgb(223, 169, 7);
+            --seccolor: rgb(230, 186, 120);
+            --textcolor:white;
+            --defop:0.5;
+        }
+
+        * {
+            margin: 0%;
+            padding: 0%;
+        }
+
+        ul {
+            display: flex;
+        }
+
+        ul > li {
+            list-style-type: none;
+            padding: 20px;
+            opacity: var(--defop);
+            color: var(--textcolor);
+            border: 3px  solid var(--seccolor,red) ;
+
+        }
+
+        ul > :nth-child(1){
+            --color: rgb(255, 10, 214);
+            background-color: var(--color);
+        }
+
+        .nav {
+            background-color: var(--color);
+        }
+
+        .container {
+            background-color: var(--seccolor);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+    <div class="container">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur sit quo amet provident aperiam esse.
+        Architecto praesentium nisi consectetur ducimus quis porro modi consequatur quasi ex nihil, soluta fuga ratione
+        vel aut deleniti explicabo aliquam nobis pariatur hic molestiae! Eos adipisci itaque sed quam deserunt
+        consequuntur amet ipsum quae alias.
+    </div>
+</body>
+
+</html>

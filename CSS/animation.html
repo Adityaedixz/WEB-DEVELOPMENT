@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Animation</title>
+    <style>
+        .container{
+            height: 90vh;
+            width: 70vw;
+            background-color: yellow;
+        }
+        .box{
+            background-color: red;
+            height: 5vh;
+            width: 5vw;
+            /* animation-name: adianimation;
+            animation-duration: 2s;
+            animation-delay: 0.7s;
+            animation-iteration-count: 3;   
+            animation-timing-function: cubic-bezier(0, 0.35, 0.69, 0.29);
+            animation-direction: alternate;
+            animation-play-state: paused; */
+
+            /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+            animation: adianimation 3s ease-in-out 1s infinite alternate,
+                        adiii 3s linear 1s 1 ;
+                        
+        }
+        @keyframes adianimation{
+            from{
+                background-color: seagreen;
+               transform: translateX(10px) scale(0.5);
+            }
+            to{
+                background-color: blue;
+                transform: translateX(490px)  scale(2);
+            }
+        }   
+        @keyframes adiii{
+            20%{
+                transform: rotate(60deg);
+            }
+            40%{
+            transform: rotate(90deg);
+            }
+            60%{
+                transform: rotate(180deg);
+            }
+            80%{
+                transform: rotate(270deg);
+            }
+            100%{
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">box</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transition </title>
+    <style>
+        .container{
+            width: 70vw;
+            height: 40vh;
+            background-color: red;
+        }
+        .box{
+            height: 7vh;
+            width: 7vw;
+            border: 2px solid white;
+            background-color: aqua;
+            /* transition-property: transform,background-color;
+            transition-duration: 2s;
+            transition-timing-function: ease-in-out;
+            transition-delay: 0.5s; */
+            transition: all 3s cubic-bezier(0.075, 0.82, 0.165, 1) 0.7s;
+        }
+        .trans:hover{
+            transform: translateX(10vw) translateY(10vh) scale(1.5);
+            background-color: yellow;
+            color: rgb(8, 19, 244);
+           font-weight: bolder;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box trans">Ak</div>
+    </div>
+<body>
+</html>

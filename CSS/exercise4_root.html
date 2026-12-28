@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root {
+            --color: rgb(93, 40, 40);
+            --bgcolor: rgb(234, 160, 172);
+            --bdycolor: rgb(246, 139, 164);
+            --opset: 0.5;
+        }
+
+        * {
+            margin: 0%;
+            padding: 0%;
+        }
+
+        body {
+            background-color: var(--bdycolor);
+        }
+
+        ul {
+            height: 40px;
+            list-style-type: none;
+            display: flex;
+            justify-content: center;
+            background-color: var(--bgcolor);
+
+        }
+
+        li {
+            padding: 10px 30px 10px 30px;
+            font-size: medium;
+            color: var(--color);
+
+
+        }
+
+        @font-face {
+            font-family: "myfont";
+            src: url(/myfont/myfont.ttf);
+        }
+
+        p {
+            font-family: "myfont";
+            text-transform: lowercase;
+            padding: 20px;
+            font-size: larger;
+            opacity: var(--opset);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Services</li>
+            <li>Contact Us</li>
+        </ul>
+    </div>
+    <p>Finding FDs is not mechanical; it requires understanding the meaning of data.
+        You cannot derive them from syntax — you must analyze semantic relationships.
+        Example:
+        STUDENT-COURSE(enrolno, sname, cname, classlocation, hours)
+        Possible FDs:
+        1. enrolno → sname
+        (each enrolment number identifies one student)
+        2. classcode → cname, classlocation
+        (each class code identifies a unique class name and location)
+        3. (enrolno, classcode) → hours
+        (for a student in a class, hours per week are uniquely determined)
+        Thus, FDs describe constraints that must always hold true in the database.
+        SEMANTIC NATURE OF FDs
+        Functional Dependencies express real-world rules among attributes.
+        Examples:
+        • (State, City, Place) → PinCode
+        → every unique combination of (State, City, Place) maps to one PinCode.
+        • PinCode → AreaCode
+        → this used to hold when landline numbers matched postal codes,
+        but ceased with mobile telephony.
+        Hence, FDs can change if the underlying real-world relationships evolve.
+        5.5 NORMALISATION USING FUNCTIONAL DEPENDENCIES
+        INTRODUCTION TO NORMALISATION
+        • Normalisation is a systematic process of organizing data in a database to:
+        o Minimize redundancy (repetitive data)
+        o Avoid anomalies (update, insertion, deletion)
+        o Ensure data consistency and efficiency
+        • Proposed by E.F. Codd (1972) — the inventor of the relational model.
+        • Normal Forms (NFs):
+        First Normal Form (1NF)
+        Second Normal Form (2NF)
+        Third Normal Form (3NF)
+        Boyce-Codd Normal Form (BCNF) — advanced version of 3NF
+        (Higher forms like 4NF and 5NF are based on multi-valued and join dependencies and will be
+        studied in the next unit.)
+        KEY IDEAS OF NORMALISATION
+        • Based on Functional Dependencies (FDs) among attributes of a relation.
+        • Each normal form builds on the previous one — you must satisfy lower normal forms
+        before moving to a higher one.
+        • Main Objectives:
+        1. Reduce data redundancy
+        2. Eliminate anomalies (insertion, deletion, update)
+        3. Maintain data integrity
+        PRACTICAL NOTE
+        • In practice, normalising up to 3NF or BCNF is sufficient for most databases.
+        • Performance consideration:
+        Sometimes designers stop at 3NF or even 2NF for efficiency.
+        This controlled reversal is called denormalisation — deliberately combining tables for
+        faster retrieval.
+        BENEFITS OF NORMALISATION
+        1. Removes redundancy
+        2. Ensures data consistency
+        3. Reduces storage waste
+        4. Improves flexibility in data updates
+        5. Makes the database design logical and modular
+        NORMALISATION PROCESS (General Approach)
+        1. Start with a relation and identify all functional dependencies (FDs).
+        2. Identify primary key for each relation.
+        3. Test the relation against each normal form condition:
+        o If the condition is not satisfied → decompose the relation into smaller relations.
+        4. Ensure two important properties during decomposition:
+        o Lossless Join (no data loss after decomposition)
+        o Dependency Preservation (FDs still hold true after decomposition) </p>
+</body>
+
+</html>

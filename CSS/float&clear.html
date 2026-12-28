@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Float & clear</title>
+    <style>
+        img {
+            /* float: left; */
+            float: right;
+        }
+
+        .cards {
+            border: 2px solid black;
+            display: flow-root;
+        }
+
+        .card {
+            border: 2px solid red;
+        }
+        .cards >:nth-child(3){
+            background-color: rgb(95, 67, 75);
+            clear: right;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cards">
+        <img src="nature.jpg" alt="nature" width="250px">
+        <div class="card">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam harum esse quisquam natus, facilis
+                mollitia deleniti numquam enim quia, ab et quibusdam odit quasi tempora accusamus, explicabo fugiat at
+                facere quis asperiores. Eius suscipit ipsam voluptate nihil maiores, facere culpa.</p>
+        </div>
+        <div class="card">
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Blanditiis, quo! Incidunt consequuntur
+                blanditiis vitae, ducimus tenetur excepturi mollitia natus quis dolores nam quos omnis error optio.
+                Neque atque magnam in adipisci suscipit facere ipsam. Id, illo, quos dolore ut officiis reiciendis
+                tempore quae iste ipsa atque modi dolor! Praesentium enim natus sunt quo reprehenderit est veniam ea
+                necessitatibus ipsum, ducimus neque, aperiam nemo voluptates odit consequatur aliquam. Pariatur impedit
+                sed provident. Magni incidunt quaerat modi nisi nihil, quam repellat. Optio labore, error blanditiis
+                quisquam laborum numquam dignissimos id libero maxime iusto illum rerum nulla voluptas voluptate ipsam,
+                commodi tempora odit.iste ipsa atque modi dolor! Praesentium enim natus sunt quo reprehenderit est veniam ea
+                necessitatibus ipsum, ducimus neque, aperiam nemo voluptates odit consequatur aliquam. Pariatur impedit
+                sed provident. Magni incidunt quaerat modi nisi nihil, quam repellat. Optio labore, error blanditiis
+                quisquam laborum numquam dignissimos id libero maxime iusto illum rerum nulla voluptas voluptate ipsam,
+                commodi tempora odit.</p>
+        </div>
+        <div class="card">Hello !!</div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>media query</title>
+    <style>
+        body {
+            background-color: rgb(251, 119, 42);
+        }
+
+        @media (orientation: landscape) {
+            body {
+                border: 3px solid black;
+            }
+        }
+
+
+        @media (max-width:450px) {
+            body {
+                background-color: red;
+            }
+
+            .boxes {
+                flex-direction: column;
+                padding: auto;
+            }
+        }
+
+        .boxes {
+            display: flex;
+        }
+
+        .box {
+            background-color: rgb(26, 235, 18);
+            padding: 3px;
+            height: 344px;
+            width: 344px;
+            margin: 3px;
+            display: flex;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        Hey i am Adii !!!
+    </div>
+    <div class="boxes">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+</body>
+</html>
